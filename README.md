@@ -107,8 +107,8 @@
 <h2>&emsp;&emsp;📊 GitHub Stats</h2>
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.shion.dev/api?username=ThuyNhanVP&theme=radical&hide_border=true&include_all_commits=true&count_private=false" />
-  <img height="160" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ThuyNhanVP&theme=radical&hide_border=true&layout=compact" />
+  <img height="160" src="https://github-stats-extended.vercel.app/api?username=ThuyNhanVP&theme=radical&hide_border=true&include_all_commits=true&count_private=false" />
+  <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ThuyNhanVP&theme=radical&hide_border=true&layout=compact" />
 </p>
 <p align="center">
   <img height="150" src="https://streak-stats.demolab.com/?user=ThuyNhanVP&theme=radical&hide_border=true" />

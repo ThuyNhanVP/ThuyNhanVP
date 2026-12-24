@@ -1,13 +1,18 @@
 <div align="center">
+  <img src="https://vercel.app" width="100%" alt="header" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Thuỵ%20Nhân&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20(Intern)&descSize=18&descAlignY=58" width="100%" alt="header" />
-
-
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/thuy.nhan.619727/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:2005thuynhan@gmail.com)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/u3b5GgpPGr)
-[![Portfolio](https://img.shields.io/badge/Portfolio-6C3FC9?style=flat-square&logo=githubpages&logoColor=white)](https://thuynhanvp.github.io/thuynhan.github.io/)
-
+  <a href="https://www.facebook.com/thuy.nhan.619727/">
+    <img src="https://shields.io" alt="Facebook" />
+  </a>
+  <a href="mailto:2005thuynhan@gmail.com">
+    <img src="https://shields.io" alt="Email" />
+  </a>
+  <a href="https://discord.gg/u3b5GgpPGr">
+    <img src="https://shields.io" alt="Discord" />
+  </a>
+  <a href="https://thuynhanvp.github.io/thuynhan.github.io/">
+    <img src="https://shields.io" alt="Portfolio" />
+  </a>
 </div>
 
 <br>
@@ -107,8 +112,8 @@
 <h2>&emsp;&emsp;📊 GitHub Stats</h2>
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.shion.dev/api?username=ThuyNhanVP&theme=radical&hide_border=true&include_all_commits=true&count_private=false" />
-  <img height="160" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ThuyNhanVP&theme=radical&hide_border=true&layout=compact" />
+  <img height="160" src="https://vercel.app" />
+  <img height="160" src="https://vercel.app" />
 </p>
 <p align="center">
   <img height="150" src="https://streak-stats.demolab.com/?user=ThuyNhanVP&theme=radical&hide_border=true" />
